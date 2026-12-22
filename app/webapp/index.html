@@ -205,7 +205,6 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
         <div>
           <h1 class="hero-name"><span class="hn1">Venkata Naga </span><span class="hn2">Raju T</span></h1>
           <p class="hero-role">SAP BTP Consultant</p>
-          <p class="hero-loc">Bengaluru, India</p>
         </div>
       </div>
       <div class="hero-btns">
@@ -344,15 +343,25 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
   const stripBtns = document.querySelectorAll('.ns-nav button');
   const heroName  = document.querySelector('.hero-name');
 
+  function setActive(id){
+    navBtns.forEach((b,i)   => b.classList.toggle('act', sections[i] === id));
+    stripBtns.forEach((b,i) => b.classList.toggle('act', sections[i] === id));
+  }
+
   const observer = new IntersectionObserver(entries => {
-    entries.forEach(e => {
-      if(e.isIntersecting){
-        navBtns.forEach((b,i)   => b.classList.toggle('act', sections[i] === e.target.id));
-        stripBtns.forEach((b,i) => b.classList.toggle('act', sections[i] === e.target.id));
-      }
-    });
-  }, {threshold: 0.35});
+    entries.forEach(e => { if(e.isIntersecting) setActive(e.target.id); });
+  }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
   sections.forEach(id => { const el = document.getElementById(id); if(el) observer.observe(el); });
+
+  // On load: highlight whichever section is already in view (browser scroll restore)
+  window.addEventListener('load', function(){
+    var active = sections[0];
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.getBoundingClientRect().top < window.innerHeight * 0.6) active = id;
+    });
+    setActive(active);
+  });
 
   // Show/hide name strip based on hero visibility
   const strip = document.getElementById('name-strip');
