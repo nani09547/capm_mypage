@@ -10,7 +10,16 @@
         }
       }
     },
-    
+    {
+      "id": "c962fb39-89d9-4185-966a-3013440e7a3d",
+      "issued_at": "2025-07-14T04:30:11.000-05:00",
+      "badge_template": {
+        "name": "SAP Certified - SAP Generative AI Developer",
+        "image": {
+          "url": "https://images.credly.com/images/1f77d707-1538-46fd-92e0-c49649da87dc/blob"
+        }
+      }
+    },
     {
       "id": "230ebf50-57db-4394-b9cb-144122989e21",
       "issued_at": "2025-03-27T00:24:53.000-05:00",
