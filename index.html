@@ -270,12 +270,6 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
 <section id="certs">
   <div class="inner">
     <div class="sec-lbl">Credentials</div><div class="sec-h">Certifications</div><div class="sec-line"></div>
-    <!-- REMOVE BEFORE PUSH: sync button for local use only -->
-    <div id="sync-wrap" style="margin-bottom:20px;display:flex;align-items:center;gap:12px">
-      <button class="btn-g" onclick="syncBadges()">↻ Sync from Credly</button>
-      <span id="sync-msg" style="font-size:0.85rem;color:#a8c080"></span>
-    </div>
-    <!-- END REMOVE -->
     <div class="cert-grid" id="cert-grid">
       <!-- shimmer placeholders while loading -->
       <div class="glass cert-card cert-shimmer"></div>
@@ -342,22 +336,6 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
 <footer>© 2026 Venkata Naga Raju T &nbsp;·&nbsp; Built with SAP CAP + HTML / CSS / JS</footer>
 
 <script>
-  // Scroll to section
-  function syncBadges() {
-    var msg = document.getElementById('sync-msg');
-    msg.textContent = 'Syncing...';
-    fetch('/sync-badges', { method: 'POST' })
-      .then(function(r){ return r.json(); })
-      .then(function(d){
-        if(d.ok){
-          msg.textContent = '✓ Synced ' + d.count + ' badges — refresh page to see';
-        } else {
-          msg.textContent = '✗ Error: ' + d.error;
-        }
-      })
-      .catch(function(){ msg.textContent = '✗ Could not reach server'; });
-  }
-
   function s(id){ var el=document.getElementById(id); if(el) el.scrollIntoView({behavior:'smooth'}); }
 
   // Active nav highlight on scroll + show name when hero is out of view
