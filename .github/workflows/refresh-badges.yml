@@ -19,24 +19,8 @@ jobs:
         run: |
           curl -s -H "User-Agent: Mozilla/5.0" \
             "https://www.credly.com/users/venkata-naga-raju-thottempudi/badges.json" \
-            | python3 -c "
-import sys, json
-raw = json.load(sys.stdin)
-badges = raw.get('data', [])
-out = {'data': []}
-for b in badges:
-    t = b.get('badge_template', {})
-    img = t.get('image', {})
-    out['data'].append({
-        'id': b.get('id', ''),
-        'issued_at': b.get('issued_at', ''),
-        'badge_template': {
-            'name': t.get('name', ''),
-            'image': {'url': img.get('url', '')}
-        }
-    })
-print(json.dumps(out, indent=2))
-" > app/webapp/data/certifications.json
+            | jq '{data: [.data[] | {id, issued_at, badge_template: {name: .badge_template.name, image: {url: .badge_template.image.url}}}]}' \
+            > app/webapp/data/certifications.json
 
       - name: Commit updated badges
         run: |
