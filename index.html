@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Venkata Naga Raju T — SAP BTP Consultant. 10+ years enterprise SAP experience. Currently at Volvo Group, Bengaluru.">
+<meta name="description" content="Venkata Naga Raju T — SAP BTP Consultant. 10+ years enterprise SAP experience. Currently at SAP Labs India, Bengaluru.">
 <title>Venkata Naga Raju T — SAP BTP Consultant</title>
 <!-- v2 -->
 <style>
@@ -30,16 +30,17 @@ nav button:hover,nav button.act{color:#a8c080;background:rgba(74,92,58,0.3)}
 .glass{background:rgba(20,30,18,0.5);backdrop-filter:blur(12px);border:1px solid rgba(168,192,128,0.12);border-radius:20px}
 
 /* SECTIONS */
-section{padding:72px 6%;position:relative;z-index:1}
-#home{padding-top:80px;padding-bottom:72px}
+section{padding:40px 6%;position:relative;z-index:1}
+#home{padding-top:100px;padding-bottom:40px}
+#certs{padding-top:32px;padding-bottom:32px}
 .inner{max-width:1080px;margin:0 auto}
 .sec-lbl{font-size:0.7rem;letter-spacing:3px;text-transform:uppercase;color:rgba(168,192,128,0.6);margin-bottom:10px}
 .sec-h{font-size:clamp(1.7rem,3.5vw,2.4rem);font-weight:800;color:#f0ebe0;line-height:1.1}
 .sec-line{width:40px;height:2px;background:linear-gradient(90deg,#6b7f52,transparent);border-radius:2px;margin:12px 0 36px}
 
 /* HERO */
-#home{min-height:100vh;display:flex;align-items:center}
-.hero-wrap{max-width:1400px;margin:0 auto;width:100%;padding:0 4%;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+#home{min-height:auto;display:flex;align-items:center}
+.hero-wrap{max-width:1400px;margin:0 auto;width:100%;padding:0 4%;display:grid;grid-template-columns:1fr 1fr;gap:100px;align-items:flex-start}
 .hero-info{display:flex;flex-direction:column;gap:0}
 .hero-photo-row{display:flex;align-items:center;gap:32px;margin-bottom:24px}
 .hero-photo{width:180px;height:180px;border-radius:50%;overflow:hidden;border:3px solid rgba(168,192,128,0.45);box-shadow:0 0 56px rgba(74,92,58,0.45);flex-shrink:0}
@@ -48,7 +49,10 @@ section{padding:72px 6%;position:relative;z-index:1}
 .hn1{color:#f0ebe0}.hn2{color:#a8c080}
 .hero-role{font-size:1.2rem;color:#8fa672;font-weight:500;margin-bottom:4px}
 .hero-loc{font-size:0.88rem;color:#7a7f75;margin-bottom:32px}
-.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:28px}
+.hero-btns{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:16px}
+.hero-social{display:flex;gap:10px;margin-bottom:28px}
+.social-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 16px;border-radius:24px;border:1px solid rgba(168,192,128,0.25);color:#8fa672;text-decoration:none;font-size:0.82rem;font-weight:600;transition:all 0.2s}
+.social-pill:hover{background:rgba(74,92,58,0.2);color:#f0ebe0;border-color:rgba(168,192,128,0.4)}
 .hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;width:100%}
 .hs{padding:20px 10px;text-align:center}
 .hs-v{font-size:1.7rem;font-weight:800;color:#a8c080}
@@ -139,6 +143,20 @@ section{padding:72px 6%;position:relative;z-index:1}
 .cf input:focus,.cf textarea:focus{border-color:rgba(168,192,128,0.35)}
 .cf textarea{min-height:110px;resize:vertical}
 
+/* CERTIFICATIONS */
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cert-card{display:flex;align-items:center;gap:18px;padding:20px;text-decoration:none;transition:border-color 0.2s}
+.cert-card:hover{border-color:rgba(168,192,128,0.3)}
+.cert-badge-img{width:80px;height:80px;object-fit:contain;flex-shrink:0;border-radius:12px;background:rgba(255,255,255,0.08);padding:6px}
+.cert-info{flex:1;min-width:0}
+.cert-title{font-size:0.88rem;font-weight:700;color:#f0ebe0;margin-bottom:6px;line-height:1.4}
+.cert-sub{font-size:0.72rem;color:#8fa672;margin-bottom:10px}
+.cert-verify{display:inline-block;font-size:0.72rem;color:rgba(168,192,128,0.6);border:1px solid rgba(168,192,128,0.2);padding:3px 10px;border-radius:12px;transition:all 0.2s}
+.cert-card:hover .cert-verify{color:#a8c080;border-color:rgba(168,192,128,0.45)}
+.cert-shimmer{height:120px;background:linear-gradient(90deg,rgba(74,92,58,0.1) 25%,rgba(74,92,58,0.2) 50%,rgba(74,92,58,0.1) 75%);background-size:200% 100%;animation:shimmer 1.6s infinite}
+@keyframes shimmer{0%{background-position:200% 0}100%{background-position:-200% 0}}
+@media(max-width:700px){.cert-grid{grid-template-columns:1fr}}
+
 /* FOOTER */
 footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1);color:#555;font-size:0.78rem;position:relative;z-index:1}
 
@@ -176,7 +194,7 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
 </nav>
 
 <!-- HOME -->
-<section id="home" style="padding:0 2%">
+<section id="home">
   <div class="hero-wrap">
 
     <div class="hero-info">
@@ -196,10 +214,24 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
         <button class="btn-go" onclick="s('projects')">Projects</button>
         <button class="btn-go" onclick="s('contact')">Contact</button>
       </div>
+      <div class="hero-social">
+        <a class="social-pill" href="https://in.linkedin.com/in/venkata-naga-raju-thottempudi" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a class="social-pill" href="https://www.credly.com/users/venkata-naga-raju-thottempudi" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 2l2.4 4.8 5.3.8-3.8 3.7.9 5.3L12 14l-4.8 2.6.9-5.3-3.8-3.7 5.3-.8z"/></svg>
+          Credly
+        </a>
+        <a class="social-pill" href="https://github.com/nani09547" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="15" height="15"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.746 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+          GitHub
+        </a>
+      </div>
       <div class="glass hero-stats">
-        <div class="hs"><div class="hs-v">10+</div><div class="hs-l">Years SAP</div></div>
+        <div class="hs"><div class="hs-v" id="exp-stat">10+</div><div class="hs-l">Years SAP</div></div>
         <div class="hs"><div class="hs-v">15+</div><div class="hs-l">Projects</div></div>
-        <div class="hs"><div class="hs-v">SAP</div><div class="hs-l">Certified</div></div>
+        <div class="hs"><div class="hs-v">4×</div><div class="hs-l">Certified</div></div>
         <div class="hs"><div class="hs-v">2×</div><div class="hs-l">Awards</div></div>
       </div>
       <div class="hero-status">
@@ -211,14 +243,13 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
     <div class="glass" style="padding:44px 40px">
       <div class="sec-lbl" style="margin-bottom:18px">About Me</div>
       <div class="ab-bio" style="margin-bottom:32px">
-        <p style="font-size:1.05rem;line-height:1.9">SAP BTP Consultant with <strong>10+ years</strong> of enterprise experience. Currently at <strong>SAP Labs India, Bengaluru</strong>.</p>
-        <p style="margin-top:16px;font-size:1.05rem;line-height:1.9">Recognised with <strong>SAP Move Award (2019)</strong>, <strong>SAP Honor Award (2018)</strong>, and nominated for the <strong>Hasso Plattner Founders' Award 2018</strong>.</p>
+        <p style="font-size:1.05rem;line-height:1.9">SAP BTP Consultant with <strong id="exp-bio">11 years 10 months</strong> of enterprise experience, specialising in ABAP, RAP, CAP, and SAP UI5/Fiori. Currently delivering cloud-first S/4HANA solutions at <strong>SAP Labs India, Bengaluru</strong>.</p>
+        <p style="margin-top:16px;font-size:1.05rem;line-height:1.9">Passionate about clean-core architecture, agile delivery, and bridging SAP backend logic with modern BTP cloud extensions — from ABAP extensions to CAP services and Fiori apps.</p>
+        <p style="margin-top:16px;font-size:1.05rem;line-height:1.9">Holds multiple <strong>SAP certifications</strong> — Generative AI Developer, Clean Core for S/4HANA, ABAP for SAP HANA 2.0, and Build Work Zone. Runner-up at the <strong>Hasso Plattner Founders' Award 2018</strong>.</p>
       </div>
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px">
         <div class="glass di" style="padding:16px 20px"><div class="dl">Company</div><div class="dv" style="font-size:1rem">SAP Labs India</div></div>
         <div class="glass di" style="padding:16px 20px"><div class="dl">Location</div><div class="dv" style="font-size:1rem">Bengaluru, India</div></div>
-        <div class="glass di" style="padding:16px 20px"><div class="dl">Experience</div><div class="dv" style="font-size:1rem">10+ Years SAP</div></div>
-        <div class="glass di" style="padding:16px 20px"><div class="dl">Certification</div><div class="dv" style="font-size:1rem">ABAP for HANA 2.0</div></div>
       </div>
     </div>
 
@@ -229,58 +260,22 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
 <section id="journey">
   <div class="inner">
     <div class="sec-lbl">Career Journey</div><div class="sec-h">Experience</div><div class="sec-line"></div>
-    <div class="tl-wrap">
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-item-content"><div class="tl-year">Aug 2022 – Present · 3 yrs 11 mos</div><div class="tl-title">SAP Technical Consultant — Volvo Group India</div><div class="tl-sub">Full-time · Bengaluru, Karnataka, India</div></div>
-        <div class="tl-logo"><img src="img/logos/Volvo_logo.png" alt="Volvo Group India"></div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-item-content"><div class="tl-year">Jun 2021 – Aug 2022 · 1 yr 3 mos</div><div class="tl-title">IT Developer Lead — FieldCore</div><div class="tl-sub">Full-time · Hyderabad, Telangana, India · Solutions · Business Process · Development · E1M Module</div></div>
-        <div class="tl-logo"><img src="img/logos/FieldCore_logo.jpeg" alt="FieldCore"></div>
-      </div>
-      <div class="tl-company">
-        <div class="tl-company-dot"></div>
-        <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">
-          <div>
-            <div class="tl-company-header">
-              <div class="tl-company-name">SAP Labs</div>
-              <div class="tl-company-duration">Sep 2017 – Jun 2021 &nbsp;·&nbsp; 3 yrs 10 mos</div>
-            </div>
-            <div class="tl-nested">
-              <div class="tl-nested-item">
-                <div class="tl-nested-dot"></div>
-                <div class="tl-nested-year">Oct 2018 – Jun 2021 · 2 yrs 9 mos</div>
-                <div class="tl-nested-role">IT Technology Consultant</div>
-                <div class="tl-nested-sub">Bengaluru, India · SAP IT C2R team — end-to-end Contracts to Revenues. i.con AI app (Account Executives), S/4 HANA Migration, CDS Views, Fiori/UI5, JavaScript, ABAP/OO-ABAP, NetWeaver Gateway/oData.</div>
-              </div>
-              <div class="tl-nested-item">
-                <div class="tl-nested-dot"></div>
-                <div class="tl-nested-year">Sep 2017 – Oct 2018 · 1 yr 2 mos</div>
-                <div class="tl-nested-role">IT Technology Associate Consultant <span class="tl-nested-badge">↑ Promoted</span></div>
-                <div class="tl-nested-sub">Bengaluru, India · SAP IT C2R team. OVP/Overview Page, Web analytics, SAP i.con apps. HANA Migration, CDS Views, Fiori/UI5, JavaScript, ABAP.</div>
-              </div>
-            </div>
-          </div>
-          <div class="tl-logo"><img src="img/logos/SAP_logo.jpeg" alt="SAP Labs"></div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-item-content"><div class="tl-year">Jun 2017 – Sep 2017 · 5 mos</div><div class="tl-title">SAP Technical Consultant — Tricon Infotech Pvt Ltd</div><div class="tl-sub">SAP Cloud HCM Engineering — PA-SE-IN tool, On-premise to Cloud sync. ABAP, NetWeaver Gateway/oData, XML, Dell Boomi.</div></div>
-        <div class="tl-logo"><img src="img/logos/tricon.png" alt="Tricon Infotech"></div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-item-content"><div class="tl-year">Jun 2016 – Dec 2016 · 7 mos</div><div class="tl-title">Junior SAP Consultant — Vishist Business Solutions</div><div class="tl-sub">Bengaluru, Karnataka, India</div></div>
-        <div class="tl-logo"><img src="img/logos/vishist.png" alt="Vishist Business Solutions"></div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot"></div>
-        <div class="tl-item-content"><div class="tl-year">Feb 2015 – Jun 2016 · 1 yr 5 mos</div><div class="tl-title">Jr SAP Consultant — Wissen Infotech</div><div class="tl-sub">Greater Bengaluru Area</div></div>
-        <div class="tl-logo"><img src="img/logos/wissen.png" alt="Wissen Infotech"></div>
-      </div>
+    <div class="tl-wrap" id="tl-wrap">
+      <!-- loaded from data/experience.json -->
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="inner">
+    <div class="sec-lbl">Credentials</div><div class="sec-h">Certifications</div><div class="sec-line"></div>
+    <div class="cert-grid" id="cert-grid">
+      <!-- shimmer placeholders while loading -->
+      <div class="glass cert-card cert-shimmer"></div>
+      <div class="glass cert-card cert-shimmer"></div>
+      <div class="glass cert-card cert-shimmer"></div>
+      <div class="glass cert-card cert-shimmer"></div>
     </div>
   </div>
 </section>
@@ -306,7 +301,7 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
     <div class="sec-lbl">Work</div><div class="sec-h">Projects</div><div class="sec-line"></div>
     <div class="pr-grid">
       <div class="glass pr-c"><div class="pr-top">🔄</div><div class="pr-b"><div class="pr-t">Order To Cash Cockpit</div><div class="pr-d">Enterprise O2C automation at SAP. Nominated for Hasso Plattner Founders' Award 2018.</div><div class="pr-tags"><span class="pr-tg">ABAP</span><span class="pr-tg">UI5</span><span class="pr-tg">SAP ERP</span><span class="pr-tg">Fiori</span></div></div></div>
-      <div class="glass pr-c"><div class="pr-top">📊</div><div class="pr-b"><div class="pr-t">Vehicle Expense Tracker</div><div class="pr-d">SAP CAP + Google Sheets as live database + SAP Document AI + analytics dashboard.</div><div class="pr-tags"><span class="pr-tg">SAP CAP</span><span class="pr-tg">UI5</span><span class="pr-tg">Node.js</span><span class="pr-tg">Document AI</span></div><a class="pr-lnk" href="https://github.com/raju-t" target="_blank">GitHub</a></div></div>
+      <div class="glass pr-c"><div class="pr-top">📊</div><div class="pr-b"><div class="pr-t">Vehicle Expense Tracker</div><div class="pr-d">SAP CAP + Google Sheets as live database + SAP Document AI + analytics dashboard.</div><div class="pr-tags"><span class="pr-tg">SAP CAP</span><span class="pr-tg">UI5</span><span class="pr-tg">Node.js</span><span class="pr-tg">Document AI</span></div><a class="pr-lnk" href="https://github.com/nani09547" target="_blank">GitHub</a></div></div>
       <div class="glass pr-c"><div class="pr-top">🌐</div><div class="pr-b"><div class="pr-t">Personal Portfolio</div><div class="pr-d">This site — SAP CAP backend, pure HTML/CSS/JS frontend with MVC architecture.</div><div class="pr-tags"><span class="pr-tg">SAP CAP</span><span class="pr-tg">HTML5</span><span class="pr-tg">CSS3</span><span class="pr-tg">JavaScript</span></div></div></div>
     </div>
   </div>
@@ -318,21 +313,21 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
     <div class="sec-lbl">Say Hello</div><div class="sec-h">Get In Touch</div><div class="sec-line"></div>
     <div class="ct-grid">
       <div class="glass ct-l">
-        <h3>Let's Work Together</h3>
-        <p>Open to SAP consulting, full-stack development projects, and collaboration opportunities.</p>
+        <h3>To Know More</h3>
         <div class="sc-list">
           <a class="glass sc-it" href="mailto:thottempudinani6@gmail.com"><span class="si-ic">✉️</span><div><div class="si-lb">Email</div><div class="si-vl">thottempudinani6@gmail.com</div></div></a>
-          <a class="glass sc-it" href="https://in.linkedin.com/in/venkata-naga-raju-thottempudi" target="_blank"><span class="si-ic">💼</span><div><div class="si-lb">LinkedIn</div><div class="si-vl">venkata-naga-raju-thottempudi</div></div></a>
-          <div class="glass sc-it"><span class="si-ic">📍</span><div><div class="si-lb">Location</div><div class="si-vl">Bengaluru, Karnataka, India</div></div></div>
-        </div>
+          <a class="glass sc-it" href="https://in.linkedin.com/in/venkata-naga-raju-thottempudi" target="_blank" rel="noopener"><span class="si-ic">💼</span><div><div class="si-lb">LinkedIn</div><div class="si-vl">venkata-naga-raju-thottempudi</div></div></a>
+          <a class="glass sc-it" href="https://github.com/nani09547" target="_blank" rel="noopener"><span class="si-ic">🐙</span><div><div class="si-lb">GitHub</div><div class="si-vl">nani09547</div></div></a>
+          <a class="glass sc-it" href="https://www.credly.com/users/venkata-naga-raju-thottempudi" target="_blank" rel="noopener"><span class="si-ic">🏅</span><div><div class="si-lb">Credly</div><div class="si-vl">View Certifications</div></div></a>        </div>
       </div>
       <div class="glass ct-r">
-        <div class="cf">
-          <input placeholder="Your Name">
-          <input placeholder="Email Address" type="email">
-          <textarea placeholder="Tell me about your project..."></textarea>
-          <button class="btn-g" style="align-self:flex-start">Send Message</button>
-        </div>
+        <form class="cf" id="contact-form" onsubmit="submitContact(event)">
+          <input id="cf-name" placeholder="Your Name" required>
+          <input id="cf-email" placeholder="Email Address" type="email" required>
+          <textarea id="cf-msg" placeholder="Tell me about your..." required></textarea>
+          <button class="btn-g" type="submit" style="align-self:flex-start">Send Message</button>
+          <div id="cf-status" style="font-size:0.85rem;color:#a8c080;display:none">Message sent — opening your email app...</div>
+        </form>
       </div>
     </div>
   </div>
@@ -342,7 +337,7 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
 
 <script>
   // Scroll to section
-  function s(id){ document.getElementById(id).scrollIntoView({behavior:'smooth'}); }
+  function s(id){ var el=document.getElementById(id); if(el) el.scrollIntoView({behavior:'smooth'}); }
 
   // Active nav highlight on scroll + show name when hero is out of view
   const sections  = ['home','journey','skills','projects','contact'];
@@ -369,6 +364,133 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
     nav.classList.toggle('hide', hidden);
   }, {threshold: 0.1});
   if(heroName) heroObserver.observe(heroName);
+
+  // Dynamic experience from Feb 2015
+  (function(){
+    var start  = new Date(2015, 1, 1);
+    var now    = new Date();
+    var total  = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+    var years  = Math.floor(total / 12);
+    var months = total % 12;
+    var full   = months > 0 ? years + ' years ' + months + ' months' : years + ' years';
+    var short  = years + '+';
+    var el;
+    el = document.getElementById('exp-stat'); if(el) el.textContent = short;
+    el = document.getElementById('exp-bio');  if(el) el.textContent = full;
+    el = document.getElementById('exp-tile'); if(el) el.textContent = full + ' SAP';
+  })();
+
+  // Load Credly badges dynamically
+  (function(){
+    var grid = document.getElementById('cert-grid');
+    if(!grid) return;
+    var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    function fmtDate(iso){
+      var d = new Date(iso);
+      return MONTHS[d.getUTCMonth()] + ' ' + d.getUTCFullYear();
+    }
+    function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+    function renderBadges(badges){
+      if(!badges.length){ grid.innerHTML='<p style="color:#8a8f85;padding:20px">No badges found.</p>'; return; }
+      grid.innerHTML = badges.map(function(b){
+        var t = b.badge_template || {};
+        var img = esc((t.image || {}).url || '');
+        var name = esc(t.name || '');
+        var date = b.issued_at ? fmtDate(b.issued_at) : '';
+        var url = esc(b.id ? 'https://www.credly.com/badges/'+b.id+'/public_url' : '#');
+        return '<a class="glass cert-card" href="'+url+'" target="_blank" rel="noopener">'+
+          '<img class="cert-badge-img" src="'+img+'" alt="'+name+'" loading="lazy" onerror="this.style.opacity=\'0.3\'">'+
+          '<div class="cert-info">'+
+            '<div class="cert-title">'+name+'</div>'+
+            '<div class="cert-sub">SAP &nbsp;·&nbsp; '+date+'</div>'+
+          '</div>'+
+          '</a>';
+      }).join('');
+    }
+    fetch('/credly-badges')
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(data){ renderBadges(data.data || []); })
+      .catch(function(){
+        grid.innerHTML='<p style="color:#8a8f85;padding:20px 0">Could not load badges. View them on <a href="https://www.credly.com/users/venkata-naga-raju-thottempudi" target="_blank" style="color:#a8c080">Credly ↗</a></p>';
+      });
+  })();
+  // Load experience from static JSON
+  (function(){
+    var wrap = document.getElementById('tl-wrap');
+    if(!wrap) return;
+
+    function calcDuration(startStr) {
+      var parts = startStr.split('-');
+      var start = new Date(parseInt(parts[0]), parseInt(parts[1]) - 1, 1);
+      var now   = new Date();
+      var total = (now.getFullYear() - start.getFullYear()) * 12 + (now.getMonth() - start.getMonth());
+      var yrs   = Math.floor(total / 12);
+      var mos   = total % 12;
+      return (yrs > 0 ? yrs + ' yr' + (yrs > 1 ? 's' : '') + ' ' : '') + (mos > 0 ? mos + ' mo' + (mos > 1 ? 's' : '') : '');
+    }
+
+    function renderSimple(e) {
+      var dur = e.duration || (e.startDate ? calcDuration(e.startDate) : '');
+      return '<div class="tl-item">' +
+        '<div class="tl-dot"></div>' +
+        '<div class="tl-item-content">' +
+          '<div class="tl-year">' + e.period + (dur ? ' · ' + dur : '') + '</div>' +
+          '<div class="tl-title">' + e.title + ' — ' + e.company + '</div>' +
+          '<div class="tl-sub">' + e.detail + '</div>' +
+        '</div>' +
+        '<div class="tl-logo"><img src="' + e.logo + '" alt="' + e.company + '" onerror="this.style.opacity=\'0.2\'"></div>' +
+      '</div>';
+    }
+
+    function renderGrouped(e) {
+      var nestedHtml = e.roles.map(function(r) {
+        return '<div class="tl-nested-item">' +
+          '<div class="tl-nested-dot"></div>' +
+          '<div class="tl-nested-year">' + r.period + ' · ' + r.duration + '</div>' +
+          '<div class="tl-nested-role">' + r.title + (r.promoted ? ' <span class="tl-nested-badge">↑ Promoted</span>' : '') + '</div>' +
+          '<div class="tl-nested-sub">' + r.detail + '</div>' +
+        '</div>';
+      }).join('');
+      return '<div class="tl-company">' +
+        '<div class="tl-company-dot"></div>' +
+        '<div style="display:flex;align-items:flex-start;justify-content:space-between;gap:16px">' +
+          '<div>' +
+            '<div class="tl-company-header">' +
+              '<div class="tl-company-name">' + e.company + '</div>' +
+              '<div class="tl-company-duration">' + e.period + ' &nbsp;·&nbsp; ' + e.duration + '</div>' +
+            '</div>' +
+            '<div class="tl-nested">' + nestedHtml + '</div>' +
+          '</div>' +
+          '<div class="tl-logo"><img src="' + e.logo + '" alt="' + e.company + '" onerror="this.style.opacity=\'0.2\'"></div>' +
+        '</div>' +
+      '</div>';
+    }
+
+    fetch('data/experience.json')
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(data){
+        wrap.innerHTML = data.map(function(e){
+          return e.type === 'grouped' ? renderGrouped(e) : renderSimple(e);
+        }).join('');
+      })
+      .catch(function(){
+        wrap.innerHTML = '<p style="color:#8a8f85;padding:20px 0">Could not load experience data.</p>';
+      });
+  })();
+
+function submitContact(e) {
+    e.preventDefault();
+    var name = document.getElementById('cf-name').value.trim();
+    var email = document.getElementById('cf-email').value.trim();
+    var msg  = document.getElementById('cf-msg').value.trim();
+    if (!name || !email || !msg) { alert('Please fill in all fields.'); return; }
+    var subject = encodeURIComponent('Message from ' + name);
+    var body    = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + msg);
+    window.location.href = 'mailto:thottempudinani6@gmail.com?subject=' + subject + '&body=' + body;
+    var st = document.getElementById('cf-status');
+    st.style.display = 'block';
+    setTimeout(function(){ st.style.display = 'none'; }, 4000);
+  }
 </script>
 </body>
 </html>

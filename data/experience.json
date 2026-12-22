@@ -1,0 +1,79 @@
+[
+  {
+    "type": "simple",
+    "period": "Aug 2023 – Present",
+    "startDate": "2023-08",
+    "title": "SAP Integration Consultant",
+    "company": "SAP Labs India",
+    "detail": "Full-time · Bengaluru, Karnataka, India",
+    "logo": "img/logos/SAP_logo.jpeg"
+  },
+  {
+    "type": "simple",
+    "period": "Aug 2022 – Aug 2023",
+    "duration": "1 year",
+    "title": "SAP Technical Consultant",
+    "company": "Volvo Group India",
+    "detail": "Full-time · Bengaluru, Karnataka, India",
+    "logo": "img/logos/Volvo_logo.png"
+  },
+  {
+    "type": "simple",
+    "period": "Jun 2021 – Aug 2022",
+    "duration": "1 yr 3 mos",
+    "title": "IT Developer Lead",
+    "company": "FieldCore",
+    "detail": "Full-time · Hyderabad, Telangana, India · Solutions · Business Process · Development · ETM Module",
+    "logo": "img/logos/FieldCore_logo.jpeg"
+  },
+  {
+    "type": "grouped",
+    "company": "SAP Labs",
+    "period": "Sep 2017 – Jun 2021",
+    "duration": "3 yrs 10 mos",
+    "logo": "img/logos/SAP_logo.jpeg",
+    "roles": [
+      {
+        "period": "Oct 2018 – Jun 2021",
+        "duration": "2 yrs 9 mos",
+        "title": "IT Technology Consultant",
+        "promoted": false,
+        "detail": "Bengaluru, India · SAP IT C2R team — end-to-end Contracts to Revenues. i.con AI app (Account Executives), S/4 HANA Migration, CDS Views, Fiori/UI5, JavaScript, ABAP/OO-ABAP, NetWeaver Gateway/oData."
+      },
+      {
+        "period": "Sep 2017 – Oct 2018",
+        "duration": "1 yr 2 mos",
+        "title": "IT Technology Associate Consultant",
+        "promoted": true,
+        "detail": "Bengaluru, India · SAP IT C2R team. OVP/Overview Page, Web analytics, SAP i.con apps. HANA Migration, CDS Views, Fiori/UI5, JavaScript, ABAP."
+      }
+    ]
+  },
+  {
+    "type": "simple",
+    "period": "Jun 2017 – Sep 2017",
+    "duration": "5 months",
+    "title": "SAP Technical Consultant",
+    "company": "Tricon Infotech Pvt Ltd",
+    "detail": "SAP Cloud HCM Engineering — PA-SE-IN tool, On-premise to Cloud sync. ABAP, NetWeaver Gateway/oData, XML, Dell Boomi.",
+    "logo": "img/logos/tricon.png"
+  },
+  {
+    "type": "simple",
+    "period": "Jun 2016 – Dec 2016",
+    "duration": "7 months",
+    "title": "Junior SAP Consultant",
+    "company": "Vishist Business Solutions",
+    "detail": "Bengaluru, Karnataka, India",
+    "logo": "img/logos/vishist.png"
+  },
+  {
+    "type": "simple",
+    "period": "Feb 2015 – Jun 2016",
+    "duration": "1 yr 5 mos",
+    "title": "Jr SAP Consultant",
+    "company": "Wissen Infotech",
+    "detail": "Greater Bengaluru Area",
+    "logo": "img/logos/wissen.png"
+  }
+]
