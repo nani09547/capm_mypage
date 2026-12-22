@@ -410,7 +410,7 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
     fetch('/credly-badges')
       .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
       .catch(function(){
-        return fetch('https://www.credly.com/users/venkata-naga-raju-thottempudi/badges.json')
+        return fetch('data/certifications.json')
           .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); });
       })
       .then(function(data){ renderBadges(data.data || []); })

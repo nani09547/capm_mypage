@@ -1,0 +1,36 @@
+{
+  "data": [
+    {
+      "id": "3bb19340-d945-4e33-beb8-1cc4208dc687",
+      "issued_at": "2025-12-29T00:00:00.000Z",
+      "badge_template": {
+        "name": "SAP Certified Associate - SAP Build Work Zone - Implementation and Administration",
+        "image": { "url": "https://images.credly.com/images/b7c4ae8a-0728-4a4e-8e06-c716d73bebc2/image.png" }
+      }
+    },
+    {
+      "id": "c962fb39-89d9-4185-966a-3013440e7a3d",
+      "issued_at": "2025-07-14T00:00:00.000Z",
+      "badge_template": {
+        "name": "SAP Certified - SAP Generative AI Developer",
+        "image": { "url": "https://images.credly.com/images/1f77d707-1538-46fd-92e0-c49649da87dc/blob" }
+      }
+    },
+    {
+      "id": "230ebf50-57db-4394-b9cb-144122989e21",
+      "issued_at": "2025-03-27T00:00:00.000Z",
+      "badge_template": {
+        "name": "Managing Clean Core for SAP S/4HANA Cloud - Record of Achievement",
+        "image": { "url": "https://images.credly.com/images/8ba6ff4c-e8ae-43f6-8c66-3506697afce5/image.png" }
+      }
+    },
+    {
+      "id": "b7684fc8-62a5-4e4c-94e9-0da197afba10",
+      "issued_at": "2021-05-20T00:00:00.000Z",
+      "badge_template": {
+        "name": "SAP Certified Development Specialist - ABAP for SAP HANA 2.0",
+        "image": { "url": "https://images.credly.com/images/c404c861-c9d8-49d5-aa48-1e69fdb83f04/E_HANAAW_16.png" }
+      }
+    }
+  ]
+}
