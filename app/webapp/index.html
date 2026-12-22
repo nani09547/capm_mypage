@@ -409,6 +409,10 @@ footer{text-align:center;padding:28px;border-top:1px solid rgba(168,192,128,0.1)
     }
     fetch('/credly-badges')
       .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .catch(function(){
+        return fetch('https://www.credly.com/users/venkata-naga-raju-thottempudi/badges.json')
+          .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); });
+      })
       .then(function(data){ renderBadges(data.data || []); })
       .catch(function(){
         grid.innerHTML='<p style="color:#8a8f85;padding:20px 0">Could not load badges. View them on <a href="https://www.credly.com/users/venkata-naga-raju-thottempudi" target="_blank" style="color:#a8c080">Credly ↗</a></p>';
